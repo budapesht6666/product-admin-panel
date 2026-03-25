@@ -38,7 +38,7 @@ export function LoginForm() {
   }
 
   return (
-    <Card className="max-w-md mx-auto mt-10">
+    <Card className="max-w-md mx-auto mt-10 mx-4 max-w-[calc(100vw-2rem)] sm:max-w-md">
       <CardHeader>
         <CardTitle>Admin Login</CardTitle>
       </CardHeader>
